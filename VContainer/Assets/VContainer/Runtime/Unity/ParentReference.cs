@@ -30,7 +30,7 @@ namespace VContainer.Unity
         {
             if (!string.IsNullOrEmpty(TypeName))
             {
-                foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
+                foreach (var assembly in UnityEngine.Assemblies.CurrentAssemblies.GetLoadedAssemblies())
                 {
                     Type = assembly.GetType(TypeName);
                     if (Type != null)
